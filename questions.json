@@ -1,0 +1,233 @@
+{
+  "heading": "Real World Analysis Of Surface Area",
+  "topics": [
+    {
+        "heading": "Real World Analysis Of Surface Area",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": ["A rectangular room has length = 9 m, width = 7 m, and height = 5 m. Only the walls are to be painted. Find the total area to be painted."],
+    "options": [
+      { "text": "120 m²" },
+      { "text": "128 m²" },
+      { "text": "140 m²" },
+      { "text": "160 m²" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 2,
+    "question": ["A tent is shaped like a square pyramid. Each side of the square base is 4 m and the slant height is 5 m. The base rests on the ground and is not covered. Find the total area of cloth required to make the tent."],
+    "options": [
+      { "text": "40 m²" },
+      { "text": "50 m²" },
+      { "text": "60 m²" },
+      { "text": "70 m²" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": ["A rectangular hall has length = 12 m, width = 10 m, and height = 5 m. Only the walls are to be covered with wallpaper. If the wallpaper costs $45 per m², find the total cost."],
+    "options": [
+      { "text": "$4400" },
+      { "text": "$9900" },
+      { "text": "$4990" },
+      { "text": "$5000" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": ["A roof is in the shape of a square pyramid. Each side of the square base is 10 m and the slant height is 6 m. Find the total surface area of the sloping roof that will be tiled."],
+    "options": [
+      { "text": "100 m²" },
+      { "text": "120 m²" },
+      { "text": "140 m²" },
+      { "text": "160 m²" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": ["A rectangular hall has length = 14 m, width = 9 m, and height = 5 m. The floor and the four walls are to be tiled. If each tile covers 2500 cm², find the number of tiles required."],
+    "options": [
+      { "text": "1424" },
+      { "text": "1242" },
+      { "text": "1422" },
+      { "text": "1224" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": ["A house is in the shape of a rectangular block with length = 15 m, width = 10 m, and height = 7 m. The front of the house is along the longest side. Only three outer walls need to be painted as the back wall is attached to another building. If paint covers 10 m² per litre and costs $280 per litre, find the total cost of painting."],
+    "options": [
+      { "text": "$5600" },
+      { "text": "$5880" },
+      { "text": "$6000" },
+      { "text": "$6860" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 7,
+    "question": ["A monument has a square base of 3 m side and a slant height of 4 m. Only the sloping sides are to be covered with foil. If each foil sheet covers 3 m², find the number of sheets required."],
+    "options": [
+      { "text": "8" },
+      { "text": "10" },
+      { "text": "12" },
+      { "text": "15" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": ["A rectangular wooden box has a length of 1 m, width of 0.6 m, and height of 0.5 m. The bottom of the box is fixed to the floor. Find the total surface area that must be polished."],
+    "options": [
+      { "text": "2.4 m²" },
+      { "text": "2.6 m²" },
+      { "text": "2.2 m²" },
+      { "text": "1.2 m²" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 9,
+    "question": ["A square water tank has a base of side 6 m and a height of 5 m. It is open at the top. Both the inside and outside walls are to be painted. The base lies on the ground and is fixed to it. The cost of painting the inside is $30/m² and the cost of painting the outside is $25/m². Find the total cost."],
+    "options": [
+      { "text": "$6600" },
+      { "text": "$6875" },
+      { "text": "$8250" },
+      { "text": "$7680" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 10,
+    "question": ["A square open-top tank has base side = 4 m and height = 3 m. The inside is painted with an interior paint costing $18/m² and the outside walls with an exterior paint costing $12/m². Find the total painting cost."],
+    "options": [
+      { "text": "$1600" },
+      { "text": "$1728" },
+      { "text": "$1802" },
+      { "text": "$1994" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": ["A tent is shaped like a square pyramid with base side = 6 m and slant height = 4 m. The tent has one open triangular door of area 3 m². Find the total area of cloth used."],
+    "options": [
+      { "text": "40 m²" },
+      { "text": "42 m²" },
+      { "text": "45 m²" },
+      { "text": "48 m²" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 12,
+    "question": ["A warehouse has length = 20 m, width = 15 m, and height = 10 m. The four walls are to be painted. If paint covers 8 m² per litre and costs $250 per litre, find the total cost."],
+    "options": [
+      { "text": "$21,875" },
+      { "text": "$27,182" },
+      { "text": "$28,172" },
+      { "text": "$27,285" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": ["A cubical box has a side of 3 m. All its faces except the bottom are painted. Find the total area painted."],
+    "options": [
+      { "text": "40 m²" },
+      { "text": "42 m²" },
+      { "text": "44 m²" },
+      { "text": "45 m²" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 14,
+    "question": ["A square water reservoir has a base side of 8 m and a height of 5 m. It is open at the top. Both the inside and outside walls are to be painted, but the base’s outer side rests on the ground and will not be painted. The cost of inside painting is $30 per m², and the cost of outside painting is $25 per m². Find the total cost of painting."],
+    "options": [
+      { "text": "$17100" },
+      { "text": "$10820" },
+      { "text": "$10720" },
+      { "text": "$17350" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 15,
+    "question": ["A cuboidal tank has a length of 10 m, width of 6 m, and height of 4 m. It is open at the top. The inner walls and base are painted with waterproof paint costing $28 per m², while the outer walls are painted with regular paint costing $20 per m². The outer base lies on the ground and is not painted. Find the total painting cost."],
+    "options": [
+      { "text": "$7700" },
+      { "text": "$7800" },
+      { "text": "$7850" },
+      { "text": "$7824" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 16,
+    "question": ["A rectangular swimming pool has a length of 12 m, width of 8 m, and depth of 3 m. The pool is open at the top. The inner surface is to be plastered at $40 per m², and the outer surface is to be water-sealed at $25 per m². The outer base is built on the ground and will not be sealed. Find the total cost of plastering and sealing."],
+    "options": [
+      { "text": "$11,640" },
+      { "text": "$12,800" },
+      { "text": "$13,000" },
+      { "text": "$14,200" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 17,
+    "question": ["A café is shaped like a rectangular box with a length of 10 m, a width of 6 m, and a height of 4 m. Only the outer walls are to be tiled. The back wall is attached to another building and will not be tiled. The 10 m long front wall has a door 2 m high and 1.2 m wide, and a window 1.5 m high and 2 m wide, which are not to be tiled. Find the total area that will be tiled."],
+    "options": [
+      { "text": "67.8 m²" },
+      { "text": "82.6 m²" },
+      { "text": "70.8 m²" },
+      { "text": "72.6 m²" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 18,
+    "question": ["A library hall is shaped like a rectangular prism with a length of 14 m, width of 9 m, and height of 5 m. All outer walls are to be painted except the back wall, which is attached to another section. The 14 m long front wall has a 2 m by 1 m door and a 3 m by 2 m window, which are not painted. Find the total wall area that will be painted."],
+    "options": [
+      { "text": "152 m²" },
+      { "text": "148 m²" },
+      { "text": "151 m²" },
+      { "text": "145 m²" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 19,
+    "question": ["A rectangular pyramid tent has a base length of 12 m and width of 9 m. The slant height of faces along the length sides is 4.5 m, and the slant height of faces along the width sides is 6 m. One triangular face has a door of area 1.2 m². Each of the other three triangular faces has two square windows of side 0.5 m. The base rests on the ground and is not covered. Find the total cloth required to make the tent."],
+    "options": [
+      { "text": "104.8 m²" },
+      { "text": "105 m²" },
+      { "text": "105.8 m²" },
+      { "text": "105.3 m²" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 20,
+    "question": ["A camping tent is in the shape of a rectangular pyramid. The base measures 9 m by 7 m. The slant height along the length (longest) sides is 3.5 m, and along the width sides is 4.5 m. One triangular face has a doorway of 1.5 m². Each of the other three sides has two small circular windows of each of area 0.5 m². The base is on the ground and not covered. Find the total area of cloth required."],
+    "options": [
+      { "text": "56 m²" },
+      { "text": "57.4 m²" },
+      { "text": "58 m²" },
+      { "text": "58.5 m²" }
+    ],
+    "answer": 3
+  }
+]
+
+
+
+      }
+  ]
+}
